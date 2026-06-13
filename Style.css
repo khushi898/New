@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 1000px;
+    height: 540px;
+    font-family: sans-serif;
+    background-color: burlywood;
+}
+.row1 h1{
+   width: 1000px;
+   height:100%;
+   text-align: center;
+   border: 2px solid black;
+   padding: 3px;
+   box-sizing: border-box;
+   font-family: sans-serif;
+   background-color: coral;
+}
+.row2{
+    width: 1000px;
+    height: 40px;
+    display: flex;
+}
+.row2c1{
+    width: 200px;
+    height: 40px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    text-align: center;
+}
+.row2c2{
+    width: 200px;
+    height: 40px;
+    background-color:aqua;
+    border: 2px solid black;
+    text-align: center;
+}
+.row2c3{
+    width: 200px;
+    height: 40px;
+    background-color: gray;
+    border: 2px solid black;
+    text-align: center;
+}
+.row2c4{
+    width: 200px;
+    height: 40px;
+    background-color: seagreen;
+    border: 2px solid black;
+    text-align: center;
+}
+.row2c5{
+    width: 200px;
+    height: 40px;
+    background-color: cadetblue;
+    border: 2px solid black;
+    text-align: center;
+}
+.row3{
+    width: 1000px;
+    height: 200px;
+    display: flex;
+    background-color: darkgrey;
+}
+.row3left{
+    width: 250px;
+    height: 200px;
+
+}
+.row3leftR1{
+    width: 250px;
+    height: 40px;
+    background-color: beige;
+    text-align: center;
+}
+.row3leftR2{
+    width: 250px;
+    height: 40px;
+    background-color: beige;
+    text-align: center;
+}
+.row3leftR3{
+    width: 250px;
+    height: 40px;
+    background-color: beige;
+    text-align: center;
+    
+}
+.row3leftR4{
+    width: 250px;
+    height: 40px;
+    background-color: beige;
+    text-align: center;
+    
+}
+.row3leftR5{
+    width: 250px;
+    height: 40px;
+    background-color: beige;
+    text-align: center;
+    
+}
+.row3right{
+    width: 750px;
+    height: 200px;
+    border: 1px solid black;
+}
+.row4{
+    width: 1000px;
+    height: 50px;
+    background-color: azure;
+}
+.row4 h2{
+    text-align: center;
+    padding: 2px;
+    font-weight: 500;
+}
+.row5{
+    width: 1000px;
+    height: 150px;
+    display: flex;
+
+}
+.row5c1{
+    width: 333.3px;
+    height: 150px;
+}
+.row6{
+    width: 1000px;
+    height: 50px;
+    background-color: cornflowerblue;
+    text-align: center;
+    padding: 12px;
+    box-sizing: border-box;
+    font-weight: 400;
+}
